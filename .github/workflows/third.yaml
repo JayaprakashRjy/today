@@ -1,0 +1,19 @@
+name: my-third-workflow
+on:
+  workflow_dispatch
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Print Welcome to AWS
+      run: echo "welcome to AWS"
+    - name: Print Wlcome to Azure
+      run: echo "Welcome to Azure"
+  second-job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Today;s date
+      run: date
+    - name: current working directory
+      run: pwd
+        
