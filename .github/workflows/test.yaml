@@ -3,7 +3,7 @@ on:
   workflow_dispatch
 jobs:
   second-job:
-    runs-on: ubuntu:latest
+    runs-on: ubuntu-latest
     steps:
     - name: Print Welcome to devops
       run: echo "Welcome to devops"
@@ -13,8 +13,8 @@ jobs:
       run: echo "Welcome to Azure"
     - name: Print the present working directory
       run: pwd
-      
-          
+
+
 
 
 
