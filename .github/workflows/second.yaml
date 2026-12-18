@@ -1,0 +1,11 @@
+name: my-second-workflow
+on:
+  workflow_dispatch
+jobs:
+  my-second-job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Print Welcome to Devops
+      run: echo "Welcome to Devops"
+    - name: What is today date
+      run: date
