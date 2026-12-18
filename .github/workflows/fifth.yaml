@@ -1,0 +1,23 @@
+#wanted failure
+name: my-fifth-workflow
+on:
+  workflow_dispatch
+jobs:
+  myjob:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Print for AWS
+      run: echo "My AWS"
+    - name: Print for Azure
+      run: echo "My AZURE"
+    - name: Print for gcp
+      run: |
+        echo "My GCP"
+        exit 1
+    - name: Print for Docker
+      run: echo "My Docker"
+    - name: Print for Terraform
+      run: echo "My Terraform"
+      
+            
+      
