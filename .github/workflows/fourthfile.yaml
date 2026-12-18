@@ -1,0 +1,25 @@
+name: my-fourth-workflow
+on:
+  workflow_dispatch
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Print welcome to AWS
+      run: echo "welcome to AWS"
+  job2:
+    needs: job1
+    runs-on: ubuntu-latest
+    steps:
+    - name: multi commands
+      run: |
+        sleep 10
+        echo "print welcome to gcp"
+        sleep 10
+        echo "print welcome jenkins"
+  job3:
+    needs: job2
+    runs-on: ubuntu-latest
+    steps:
+    - name: Print of Kubernetes
+      run: echo "Welcome to Kubernetes"      
